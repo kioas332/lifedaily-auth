@@ -17,8 +17,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test": "vitest run",
-    "prepare": "tsc -p tsconfig.json"
+    "test": "vitest run"
   },
   "license": "UNLICENSED",
   "private": true,
@@ -30,5 +29,6 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/kioas332/lifedaily-auth.git"
-  }
+  },
+  "packageManager": "pnpm@12.11.2"
 }
